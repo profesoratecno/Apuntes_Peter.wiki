@@ -10,7 +10,7 @@ Telescopios robóticos disponibles en PETeR.
 Cómo solicitar observaciones a través de PETeR.
 
 
-## Sesión 2. Explora el Sistema Solar con PETeR
+## [Sesión 2. Explora el Sistema Solar con PETeR](https://github.com/profesoratecno/Apuntes_Peter/wiki/Sesi%C3%B3n-2.-Explora-el-Sistema-Solar-con-PETeR)
 
 Conceptos: planetas interiores y exteriores, leyes del movimiento planetario, asteroides y cometas. 
 Habilidades: obtener imágenes de objetos del Sistema Solar con PETeR, trabajar con imágenes astronómicas, medir tamaños y distancias angulares en el cielo. 
