@@ -47,7 +47,7 @@ Proyecto Educativo con Telescopios Robóticos
 
 *5% tiempo total (~40 h/semestre) para proyectos educativos/divulgativos en España*
 
-<img src="Imagenes/liverpool-dlopez_LT_faceb-slide-3-300x200.jpg" width="450" align="center">
+<img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/liverpool-dlopez_LT_faceb-slide-3-300x200.jpg" width="450" align="center">
 
 ## [Red de Telescopios. Las Cumbres](https://www.iac.es/peter/telescopios/observatorio-las-cumbres/)
 
@@ -57,7 +57,7 @@ Proyecto Educativo con Telescopios Robóticos
 
 *Socio educativo: 20 - 40 horas para PETeR por curso (2018 – 2020). Telescopios de 40 cm en Tenerife, Australia, Sudáfrica, Chile, Texas y Hawái*
 
-<img src="Imagenes/LCO_Tenerife-768x512.jpg" width="450" align="center">
+<img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/LCO_Tenerife-768x512.jpg" width="450" align="center">
 
 
 # ¿Qué podemos hacer con PETeR?
@@ -66,7 +66,7 @@ Proyecto Educativo con Telescopios Robóticos
 Obtener nuestras propias imágenes del Universo
 
 
-| <img src="Imagenes/LunaLlena-1-300x291.jpg" width="150" align="center"> | <img src="Imagenes/Jup_3col_lum_Mk1_nsm508_NSOweb_sm-300x286.jpg" width="150" align="center"> | <img src="Imagenes/M20_LT-297x300.jpg" width="150" align="center">                   *Nebulosa Trífida (M 20). Crédito: Telescopio Liverpool* | <img src="Imagenes/NGC4216_LT-300x300.jpg" width="150" align="center">                                 *Galaxia NGC 4216. Crédito: Telescopio Liverpool* |
+| <img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/LunaLlena-1-300x291.jpg" width="150" align="center"> | <img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/Jup_3col_lum_Mk1_nsm508_NSOweb_sm-300x286.jpg" width="150" align="center"> | <img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/M20_LT-297x300.jpg" width="150" align="center">                   *Nebulosa Trífida (M 20). Crédito: Telescopio Liverpool* | <img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/NGC4216_LT-300x300.jpg" width="150" align="center">                                 *Galaxia NGC 4216. Crédito: Telescopio Liverpool* |
 |---------------------------------|----------------------------|----------------------------------|------------------------------|
 
  La Luna, los planetas, cúmulos de estrellas, nebulosas, galaxias, ....
