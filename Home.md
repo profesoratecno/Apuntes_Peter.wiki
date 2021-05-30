@@ -1,7 +1,7 @@
 # Webinars/PETeR
 Curso 2020-2021
 
-## Sesión 1. Cómo observar el Universo con PETeR
+## [Sesión 1. Cómo observar el Universo con PETeR](https://github.com/profesoratecno/Apuntes_Peter/wiki/Sesi%C3%B3n-1.-C%C3%B3mo-observar-el-Universo-con-PETeR)
 
 Los cielos de Canarias, el IAC y sus Observatorios. 
 Qué es un telescopio robótico. 
