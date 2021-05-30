@@ -5,7 +5,7 @@ Entre los tres mejores lugares para observar el cielo, hay uno es nuestro pais, 
 - Observatorio del Teide en Tenerife.
 - Observatorio del Roque lo de los Muchachos en La Palma.
 
-<img src="https://github.com/profesoratecno/Apuntes_Peter/Imagenes/logo-horizontal-b.png" width="800" align="center">
+<img src="https://github.com/profesoratecno/Apuntes_Peter/blob/master/Imagenes/logo-horizontal-b.png" width="800" align="center">
 
 # PETeR
 
